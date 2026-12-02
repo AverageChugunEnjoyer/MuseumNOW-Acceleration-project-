@@ -1,0 +1,138 @@
+.exhibit-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #2c3e50;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.exhibit-container {
+  display: flex;
+  gap: 50px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.exhibit-image-wrapper {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f5f2eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.exhibit-image {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.exhibit-info {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.exhibit-category {
+  display: inline-block;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.exhibit-title {
+  font-size: 36px;
+  margin: 0 0 20px 0;
+  color: #1a252f;
+  line-height: 1.2;
+}
+
+.exhibit-meta {
+  background-color: #f8f9fa;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  border-left: 4px solid #1a252f;
+}
+
+.exhibit-meta p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #34495e;
+}
+
+.exhibit-description {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #4a5568;
+  margin-bottom: 40px;
+  flex-grow: 1;
+}
+
+.back-button {
+  display: inline-block;
+  background-color: #1a252f;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  align-self: flex-start;
+}
+
+.back-button:hover {
+  background-color: #34495e;
+  transform: translateY(-2px);
+}
+
+.exhibit-page-error {
+  text-align: center;
+  padding: 100px 20px;
+  color: #2c3e50;
+}
+
+.exhibit-page-error h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.exhibit-page-error p {
+  color: #7f8c8d;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .exhibit-container {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .exhibit-image-wrapper {
+    padding: 20px;
+  }
+
+  .exhibit-info {
+    padding: 25px;
+  }
+
+  .exhibit-title {
+    font-size: 28px;
+  }
+
+  .back-button {
+    width: 100%;
+    text-align: center;
+  }
+}
